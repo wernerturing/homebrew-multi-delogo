@@ -1,10 +1,10 @@
 class MultiDelogo < Formula
   desc "Detect and remove logos from videos"
   homepage "https://github.com/wernerturing/multi-delogo"
-  url "https://github.com/wernerturing/multi-delogo/releases/download/v2.6.0/multi-delogo-2.6.0.tar.xz"
-  sha256 "cb014e9e1747ad9a355744472886cb77dd4ba94a44c41236ba13e7ca56caf5f1"
+  url "https://github.com/wernerturing/multi-delogo/releases/download/v2.7.0/multi-delogo-2.7.0.tar.xz"
+  sha256 "f8680740cf70fc3c8a296e7301ff1f417e060c39bc1301fe7f73eb7326846db4"
   head "https://github.com/wernerturing/multi-delogo.git"
-  version "2.6.0"
+  version "2.7.0"
   license "GPL-3.0-or-later"
 
   depends_on "autoconf" => :build
